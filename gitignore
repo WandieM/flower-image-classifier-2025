@@ -1,0 +1,19 @@
+# Dataset (too large for GitHub)
+flowers/
+*.pth
+*.pt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
